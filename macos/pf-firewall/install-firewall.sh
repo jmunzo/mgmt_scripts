@@ -8,8 +8,8 @@
 ##################################
 
 # Vars
-org="organization"
-ports=("22" "3283" "5900")
+org=$4 # ex. - "organization"
+ports=$5 # ex. - ("22" "3283" "5900")
 
 # Check for root
 if [[ $UID -ne 0 ]]; then echo "Please run $0 as root." && exit 1; fi

@@ -10,11 +10,11 @@
 ##################################
 
 # Vars
-manageDir=$4 # ex. - /Library/Management/
-specialAccounts=$5 # ex. - ("special1" "important2" "admin3")
+manageDir="$4" # ex. - /Library/Management
+specialAccounts="$5" # ex. - ("special1" "important2" "admin3")
 
 # TAR up files of user dirs to a backup directory
-backupDir=${manageDir}UserBackups
+backupDir=${manageDir}/UserBackups
 
 cd /Users
 for d in */ ; do

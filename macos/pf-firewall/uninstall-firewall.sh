@@ -8,7 +8,7 @@
 ##################################
 
 # Vars
-org="organization"
+org="$4"
 
 # Check for root
 if [[ $UID -ne 0 ]]; then echo "Please run $0 as root." && exit 1; fi

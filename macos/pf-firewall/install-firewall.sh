@@ -8,7 +8,7 @@
 ##################################
 
 # Vars
-org=$4 # ex. - "organization"
+org="$4" # ex. - "organization"
 raw_ports="$5" # ex. - "22,3283,5900"
 
 # Parse raw_ports to array

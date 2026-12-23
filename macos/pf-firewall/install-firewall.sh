@@ -9,7 +9,10 @@
 
 # Vars
 org=$4 # ex. - "organization"
-ports=$5 # ex. - ("22" "3283" "5900")
+raw_ports="$5" # ex. - "22,3283,5900"
+
+# Parse raw_ports to array
+IFS=',' read -ra ports <<< "$raw_ports"
 
 # Check for root
 if [[ $UID -ne 0 ]]; then echo "Please run $0 as root." && exit 1; fi

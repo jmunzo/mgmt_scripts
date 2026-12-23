@@ -11,7 +11,10 @@
 
 # Vars
 manageDir="$4" # ex. - /Library/Management
-specialAccounts="$5" # ex. - ("special1" "important2" "admin3")
+raw_specialAccounts="$5" # ex. - "special1" "important2" "admin3"
+
+# Parse raw_ports to array
+IFS=',' read -ra specialAccounts <<< "$raw_specialAccounts"
 
 # TAR up files of user dirs to a backup directory
 backupDir=${manageDir}/UserBackups
